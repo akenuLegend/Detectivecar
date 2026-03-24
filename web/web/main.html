@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detective car</title>
+    <style>
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-image: url('binary.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+        .frame {
+            width: 640px;
+            height: 480px;
+            border: 1px solid #000; 
+            border-radius: 4px; /* Bo góc 4px */
+            box-shadow: 0 0 60px rgba(31, 223, 79, 0.8);
+            overflow: hidden; 
+        }
+        iframe {
+            border: none; 
+        }
+    </style>
+</head>
+<body>
+    <div class="frame">
+        <iframe width="640" height="480" src="http://192.168.208.15:81/stream" frameborder="0" allowfullscreen></iframe>
+    </div>
+</body>
+</html>
